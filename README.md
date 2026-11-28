@@ -4,6 +4,8 @@
 
 > 零服务器、零账号。联网时走在线翻译，**断网时自动降级到设备端模型**，不联网也能翻。
 
+**⬇ [下载 APK v1.0](https://github.com/cnmddnmdb/Floating-window/releases/latest)** · Debug 签名，安装时需允许「未知来源」
+
 ---
 
 ## ✨ 功能特性
